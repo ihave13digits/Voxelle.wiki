@@ -1,5 +1,7 @@
 Welcome to Voxelle
 
 
-###### [Blocks](https://github.com/ihave13digits/Voxelle/wiki/Blocks)
+Voxelle is a game about placing and collecting [blocks](https://github.com/ihave13digits/Voxelle/wiki/Blocks), to build a world that is satisfactory to your liking.
+
+
 
